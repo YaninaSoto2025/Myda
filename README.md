@@ -1,33 +1,24 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Myda 🌀
+Myda es un proyecto independiente que explora la convergencia entre la ciencia de datos y el desarrollo frontend. La plataforma funciona como el punto de encuentro donde la información cruda se transforma en una interfaz visual clara y funcional.
 
-## Getting Started
+🎯 Propósito
+El objetivo principal es aplicar procesos de limpieza y estructuración de datos para construir experiencias de usuario robustas. Myda se aleja de las estructuras genéricas para centrarse en cómo la tecnología puede dar vida a la información técnica.
 
-First, run the development server:
+🛠️ Stack Técnico
+Arquitectura: Next.js & React
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Diseño y Estilos: Tailwind CSS v4
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Tipado: TypeScript
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Procesamiento: ReactMarkdown para la gestión de contenido dinámico
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+🚀 Enfoque
+Estructura: Organización lógica de la información desde el origen.
 
-## Learn More
+Interfaz: Desarrollo de componentes modernos y escalables.
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Independencia: Un ecosistema técnico autónomo y minimalista.
 
 ## Deploy on Vercel
 
